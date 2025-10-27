@@ -1,0 +1,297 @@
+[
+  {
+    "id": 1,
+    "name": "Samsung Galaxy S23 Ultra",
+    "price": "999.99",
+    "stock": "In Stock",
+    "description": "Ultra-slim, high-performance smartphone with a 6.8-inch AMOLED display.",
+    "specifications": {
+      "processor": "Snapdragon 8 Gen 2",
+      "ram": "12GB",
+      "storage": "256GB",
+      "camera": "200MP rear, 12MP front",
+      "battery": "5000mAh"
+    },
+    "rating": 4.8,
+    "category": "Smartphone",
+    "tags": ["Android", "Flagship"],
+    "manufacturer": "Samsung",
+    "year": 2025,
+    "image": "https://i.ibb.co/W4VWJMPd/galaxy-s24-ultra.webp"
+  },
+  {
+    "id": 2,
+    "name": "Pixel 8a",
+    "price": "499.99",
+    "stock": "In Stock",
+    "description": "Compact and powerful Google Pixel smartphone with 6.1-inch OLED display.",
+    "specifications": {
+      "processor": "Google Tensor G3",
+      "ram": "6GB",
+      "storage": "128GB",
+      "camera": "50MP rear, 12MP front",
+      "battery": "4300mAh"
+    },
+    "rating": 4.5,
+    "category": "Smartphone",
+    "tags": ["Android", "Mid-range"],
+    "manufacturer": "Google",
+    "year": 2025,
+    "image": "https://i.ibb.co.com/LhC7MMkT/Leaked-Google-Pixel-8a-high-quality-renders-reveal-design-changes-are-underway.jpg"
+  },
+  {
+    "id": 3,
+    "name": "JBL Headphone",
+    "price": "129.99",
+    "stock": "In Stock",
+    "description": "Premium over-ear wireless headphones with deep bass and active noise cancellation.",
+    "specifications": {
+      "battery": "30 hours",
+      "connectivity": "Bluetooth 5.2",
+      "features": "ANC, Foldable design, Built-in mic"
+    },
+    "rating": 4.6,
+    "category": "Accessories",
+    "tags": ["Audio", "Wireless"],
+    "manufacturer": "JBL",
+    "year": 2025,
+    "image": "https://i.ibb.co.com/hJ6NKJPs/71rz-QUWA9q-L-UF1000-1000-QL80.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Colmi Smartwatch",
+    "price": "79.99",
+    "stock": "In Stock",
+    "description": "Affordable smartwatch with fitness tracking and heart rate monitoring.",
+    "specifications": {
+      "display": "1.78-inch AMOLED",
+      "battery": "7 days",
+      "connectivity": "Bluetooth 5.0",
+      "features": "Heart rate, Sleep tracking, Notifications"
+    },
+    "rating": 4.3,
+    "category": "Wearable",
+    "tags": ["Smartwatch", "Budget"],
+    "manufacturer": "Colmi",
+    "year": 2025,
+    "image": "https://i.ibb.co.com/yBZ0vYG6/2111.webp"
+  },
+  {
+    "id": 5,
+    "name": "Pixell Smartwatch",
+    "price": "199.99",
+    "stock": "In Stock",
+    "description": "Premium smartwatch with customizable watch faces and fitness tracking.",
+    "specifications": {
+      "display": "1.5-inch AMOLED",
+      "battery": "2 days",
+      "connectivity": "Bluetooth 5.3",
+      "features": "ECG, GPS, Notifications, Water-resistant"
+    },
+    "rating": 4.6,
+    "category": "Wearable",
+    "tags": ["Smartwatch", "Premium"],
+    "manufacturer": "Pixell",
+    "year": 2025,
+    "image": "https://i.ibb.co.com/DfBqpkjh/Google-Pixel-Watch-on-a-persons-wrist.jpg"
+  },
+  {
+    "id": 6,
+    "name": "MacBook Pro 14\"",
+    "price": "1,999.99",
+    "stock": "In Stock",
+    "description": "High-performance laptop with Apple M3 chip and Retina display.",
+    "specifications": {
+      "processor": "Apple M3",
+      "ram": "16GB",
+      "storage": "512GB SSD",
+      "display": "14-inch Retina",
+      "battery": "18 hours"
+    },
+    "rating": 4.9,
+    "category": "Laptop",
+    "tags": ["Apple", "Laptop", "Pro"],
+    "manufacturer": "Apple",
+    "year": 2025,
+    "image": "https://i.ibb.co.com/HT9bpJD4/Mac-Book-Pro-Review-1.jpg"
+  },
+  {
+    "id": 7,
+    "name": "MacBook Air 13\"",
+    "price": "1,299.99",
+    "stock": "In Stock",
+    "description": "Lightweight Apple laptop with M2 chip and long battery life.",
+    "specifications": {
+      "processor": "Apple M2",
+      "ram": "8GB",
+      "storage": "256GB SSD",
+      "display": "13-inch Retina",
+      "battery": "15 hours"
+    },
+    "rating": 4.7,
+    "category": "Laptop",
+    "tags": ["Apple", "Laptop", "Air"],
+    "manufacturer": "Apple",
+    "year": 2025,
+    "image": "https://i.ibb.co.com/RpNyHK13/minimalist-macbook-wallpaper-high-quality-free-photo.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Samsung Galaxy A56",
+    "price": "499.99",
+    "stock": "In Stock",
+    "description": "Mid-range Samsung smartphone with 6.6-inch AMOLED display.",
+    "specifications": {
+      "processor": "Exynos 1380",
+      "ram": "6GB",
+      "storage": "128GB",
+      "camera": "50MP triple rear, 32MP front",
+      "battery": "5000mAh"
+    },
+    "rating": 4.5,
+    "category": "Smartphone",
+    "tags": ["Android", "Mid-range"],
+    "manufacturer": "Samsung",
+    "year": 2025,
+    "image": "https://i.ibb.co.com/qSQ8Ld8/Samsung-Galaxy-A56-REVIEW-front-angled-handheld.webp"
+  },
+  {
+    "id": 9,
+    "name": "Apple Watch Series 3",
+    "price": "199.99",
+    "stock": "In Stock",
+    "description": "Compact Apple smartwatch with fitness tracking and notifications.",
+    "specifications": {
+      "display": "1.65-inch OLED",
+      "battery": "18 hours",
+      "connectivity": "Bluetooth 4.2",
+      "features": "Heart rate, Fitness tracking, Notifications"
+    },
+    "rating": 4.2,
+    "category": "Wearable",
+    "tags": ["Smartwatch", "Apple"],
+    "manufacturer": "Apple",
+    "year": 2025,
+    "image": "https://i.ibb.co.com/1YSFwPbx/sd-aspect-1506608740-apple-watch-series-3-01.jpg"
+  },
+  {
+    "id": 10,
+    "name": "MacBook Pro 16\"",
+    "price": "2,499.99",
+    "stock": "In Stock",
+    "description": "Flagship Apple laptop with M3 Max chip, perfect for heavy workloads and creative professionals.",
+    "specifications": {
+      "processor": "Apple M3 Max",
+      "ram": "32GB",
+      "storage": "1TB SSD",
+      "display": "16-inch Retina",
+      "battery": "20 hours"
+    },
+    "rating": 5.0,
+    "category": "Laptop",
+    "tags": ["Apple", "Laptop", "Pro"],
+    "manufacturer": "Apple",
+    "year": 2025,
+    "image": "https://i.ibb.co.com/Fkrd5nHL/pexels-pixabay-40185.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Realme GT 3",
+    "price": "599.99",
+    "stock": "In Stock",
+    "description": "High-speed Realme smartphone with 6.62-inch AMOLED display and fast charging.",
+    "specifications": {
+      "processor": "Snapdragon 8 Gen 2",
+      "ram": "12GB",
+      "storage": "256GB",
+      "camera": "200MP rear, 32MP front",
+      "battery": "4500mAh"
+    },
+    "rating": 4.5,
+    "category": "Smartphone",
+    "tags": ["Android", "Flagship"],
+    "manufacturer": "Realme",
+    "year": 2025,
+    "image": "https://i.ibb.co/W4VWJMPd/galaxy-s24-ultra.webp"
+  },
+  {
+    "id": 12,
+    "name": "Oppo Find X7",
+    "price": "899.99",
+    "stock": "In Stock",
+    "description": "Premium Oppo smartphone with curved AMOLED display and advanced camera system.",
+    "specifications": {
+      "processor": "Snapdragon 8 Gen 2",
+      "ram": "12GB",
+      "storage": "256GB",
+      "camera": "108MP rear, 32MP front",
+      "battery": "5000mAh"
+    },
+    "rating": 4.7,
+    "category": "Smartphone",
+    "tags": ["Android", "Flagship"],
+    "manufacturer": "Oppo",
+    "year": 2025,
+    "image": "https://i.ibb.co/W4VWJMPd/galaxy-s24-ultra.webp"
+  },
+  {
+    "id": 13,
+    "name": "Vivo X100 Pro",
+    "price": "799.99",
+    "stock": "In Stock",
+    "description": "Powerful Vivo smartphone with 6.78-inch AMOLED display and AI camera features.",
+    "specifications": {
+      "processor": "Snapdragon 8 Gen 2",
+      "ram": "12GB",
+      "storage": "256GB",
+      "camera": "200MP rear, 32MP front",
+      "battery": "4700mAh"
+    },
+    "rating": 4.6,
+    "category": "Smartphone",
+    "tags": ["Android", "Flagship"],
+    "manufacturer": "Vivo",
+    "year": 2025,
+    "image": "https://i.ibb.co/W4VWJMPd/galaxy-s24-ultra.webp"
+  },
+  {
+    "id": 14,
+    "name": "OnePlus 12",
+    "price": "699.99",
+    "stock": "In Stock",
+    "description": "Fast OnePlus smartphone with 6.7-inch AMOLED display and excellent battery life.",
+    "specifications": {
+      "processor": "Snapdragon 8 Gen 2",
+      "ram": "12GB",
+      "storage": "256GB",
+      "camera": "108MP rear, 32MP front",
+      "battery": "4800mAh"
+    },
+    "rating": 4.6,
+    "category": "Smartphone",
+    "tags": ["Android", "Flagship"],
+    "manufacturer": "OnePlus",
+    "year": 2025,
+    "image": "https://i.ibb.co/W4VWJMPd/galaxy-s24-ultra.webp"
+  },
+  {
+    "id": 15,
+    "name": "Xiaomi 14 Pro",
+    "price": "749.99",
+    "stock": "In Stock",
+    "description": "Feature-rich Xiaomi smartphone with 6.8-inch AMOLED display and fast charging.",
+    "specifications": {
+      "processor": "Snapdragon 8 Gen 2",
+      "ram": "12GB",
+      "storage": "256GB",
+      "camera": "200MP rear, 32MP front",
+      "battery": "4700mAh"
+    },
+    "rating": 4.7,
+    "category": "Smartphone",
+    "tags": ["Android", "Flagship"],
+    "manufacturer": "Xiaomi",
+    "year": 2025,
+    "image": "https://i.ibb.co/W4VWJMPd/galaxy-s24-ultra.webp"
+  }
+]
